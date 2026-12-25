@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm mu5b 👋
 
-<!--
-**mu5b/mu5b** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm learning AI tools and automation, and documenting the process in public.
 
-Here are some ideas to get you started:
+## What I'm exploring
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- AI-assisted workflows and agents
+- Automation for everyday tasks
+- Prompting, evaluation, and practical tool use
+- Building small experiments and sharing what I learn
+
+## Learning in public
+
+This profile is a notebook for experiments, notes, and small projects. I focus on what actually works, what breaks, and how to make workflows more reliable.
+
+Thanks for stopping by!
